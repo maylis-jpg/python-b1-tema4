@@ -35,9 +35,12 @@ Exemple:
 """
 
 def sum():
-    # Write here your code
-    pass
+    first_number = int(input("Insert the first number: "))
+    segon_number = int(input("Insert the segon number: "))
 
+    result = first_number + segon_number
+    print(f"Result:  {result}")
+    return result
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script

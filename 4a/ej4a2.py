@@ -45,10 +45,19 @@ Exemple:
 
 def count_fruits(fruits_list):
     # Write here your code
-    pass
+    dicc_result = {}
+    count = 1
+
+    for fruit in fruits_list:
+        if fruit in dicc_result:
+            dicc_result[fruit] = dicc_result[fruit] + 1
+        else:
+            dicc_result[fruit] = 1
+    
+    return dicc_result
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
 
-# fruits = ['apple', 'banana', 'orange', 'apple', 'kiwi', 'banana', 'kiwi', 'kiwi', 'kiwi']
-# print(count_fruits(fruits))
+#fruits = ['apple', 'banana', 'orange', 'apple', 'kiwi', 'banana', 'kiwi', 'kiwi', 'kiwi']
+#print(count_fruits(fruits))

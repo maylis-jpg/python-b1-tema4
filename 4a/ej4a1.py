@@ -38,10 +38,16 @@ list_2 = [4, 5, 6, 7, 8]
 
 
 def find_intersection(list_1, list_2):
-    # Write here your code
-    pass
+    """ Retornar la intersección entre ambas llista """
+    new_list = []
 
+    for i in list_1:
+        if i in list_2:
+            new_list.append(i)
 
+    return new_list
+
+    
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
 
